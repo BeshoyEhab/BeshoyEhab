@@ -1,3 +1,70 @@
+<h1 align="center">Hey, I'm Bishoy Ehab 👋</h1>
+
+<p align="center">
+  CS student at Ain Shams, Cairo. I build <b>agentic AI systems</b> and <b>developer tools</b>.
+</p>
+
+<p align="center">
+  <a href="https://beshoyehab.github.io"><img alt="Website" src="https://img.shields.io/badge/Website-12171a?style=for-the-badge"/></a>
+  <a href="https://beshoyehab.github.io/Bishoy%20Ehab%20-%20CV.pdf"><img alt="Download my CV" src="https://img.shields.io/badge/CV-12171a?style=for-the-badge"/></a>
+  <a href="https://linkedin.com/in/bishoyehab"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge"/></a>
+  <a href="https://leetcode.com/u/BishoyEhab/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-12171a?style=for-the-badge&logo=leetcode&logoColor=FFA116"/></a>
+</p>
+
+## Featured projects
+
+### [dot-man](https://github.com/BeshoyEhab/dot-man)
+
+[![PyPI](https://img.shields.io/pypi/v/dotman-git?logo=pypi&logoColor=white&label=PyPI)](https://pypi.org/project/dotman-git/) [![Docs](https://img.shields.io/badge/docs-online-blue)](https://beshoyehab.github.io/dot-man/)
+
+A dotfile manager that treats each machine setup as a git branch, so you can try a risky config and get back to a working one in a single command.
+
+```bash
+pipx install dotman-git
+```
+
+### [animated-fetch](https://github.com/BeshoyEhab/animated-fetch)
+
+[![PyPI](https://img.shields.io/pypi/v/animated-fetch?logo=pypi&logoColor=white&label=PyPI)](https://pypi.org/project/animated-fetch/)
+
+Animated terminal art next to your `fastfetch` or `neofetch` output: vector scenes, GIFs, video, or the live output of any command.
+
+<a href="https://github.com/BeshoyEhab/animated-fetch"><img alt="A steaming Python mug animated in the terminal" src="https://raw.githubusercontent.com/BeshoyEhab/animated-fetch/main/previews/mug-angled.gif" width="160"/></a>
+
+```bash
+pipx install animated-fetch
+```
+
+### More things I've built
+
+| Project | What it does |
+|---|---|
+| [technest-rag-widget](https://github.com/BeshoyEhab/technest-rag-widget) | A website chat widget that answers from a demo store's product catalog, and says so when it doesn't know. FastAPI, BM25 retrieval and an LLM. |
+| [nilebooks-telegram-bot](https://github.com/BeshoyEhab/nilebooks-telegram-bot) | A Telegram support bot for a demo bookstore, using the same approach over its books and store policies. |
+| [Quantum-Emulator](https://github.com/BeshoyEhab/Quantum-Emulator) | A small quantum assembly language and the emulator that runs it, built with NumPy and no quantum library. |
+| [pro-mgr](https://github.com/BeshoyEhab/pro-mgr) | Runs tasks for any project from any directory, with an interactive dashboard and automatic virtualenv activation. |
+| [wifi-tracker](https://github.com/BeshoyEhab/wifi-tracker) | Tracks WiFi usage live and per app, with data caps and warnings about unknown gateways. |
+
+## Experience
+
+- **Back-End AI Engineer Intern, FlyRank** (2026): AI-powered back-end services for NLP and agentic workflows.
+- **AI & Freelance Track, NTI Summer Training** (2026): Arabic/English Q&A assistants for small businesses.
+- **Vice Head, Resonance Committee, Microsoft Student Partners at Ain Shams** (2025 to present): technical workshops and campus events.
+
+## Tech stack
+
+- **AI:** RAG, LangGraph, MCP servers, FastAPI
+- **Languages:** Python, C++, Java, SQL, Bash, GDScript
+- **Tools:** Git, Linux, Neovim, Godot
+
+## Now
+
+- Recording the first episodes of [Bishoy Dev](https://www.youtube.com/@bishoy-dev), a series going from Python to agentic AI.
+- Building RAG chatbots for small businesses as a [freelancer on Mostaql](https://mostaql.com/u/beshoyehab).
+
+---
+
+<!-- hero:start -->
 <!-- 🕹️ My contribution graph ate your dots -->
 <p align="center">
   <picture>
@@ -6,83 +73,4 @@
     <img alt="Breakout Contribution Graph" src="https://raw.githubusercontent.com/BeshoyEhab/BeshoyEhab/output/breakout/breakout-light.svg"/>
   </picture>
 </p>
-<h1 align="center">Hey, I'm Bishoy Ehab 👋</h1>
-
-<p align="center">
-  <a href="https://linkedin.com/in/bishoyehab">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://www.facebook.com/profile.php?id=61568153291574">
-    <img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white"/>
-  </a>
-  <a href="https://leetcode.com/u/BishoyEhab/">
-    <img src="https://img.shields.io/badge/LeetCode-000000.svg?style=for-the-badge&logo=LeetCode&logoColor=%23d16c06"/>
-  </a>
-  <a href="https://discord.gg/bishoy_ehab">
-    <img src="https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=800&color=58A6FF&center=true&width=500&lines=CS+Student+%40+FCIS+Ain+Shams%2C+Cairo;AI%2FML+%7C+CLI+Tooling+%7C+Game+Dev;Building+things+on+Linux+%F0%9F%90%A7" alt="Typing SVG"/>
-  </a>
-</p>
-
----
-
-## 🛠️ Tech Stack
-
-| Category | Technologies |
-|---|---|
-| **Languages** | [![Languages](https://skillicons.dev/icons?i=py,cpp,java,bash)](https://skillicons.dev) |
-| **ML / Data** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
-| **Tools** | [![Tools](https://skillicons.dev/icons?i=git,linux,neovim)](https://skillicons.dev) |
-| **Game Dev** | [![GameDev](https://skillicons.dev/icons?i=godot)](https://skillicons.dev) ![Pygame](https://img.shields.io/badge/Pygame-3776AB?style=flat-square&logo=python&logoColor=white) |
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BeshoyEhab&theme=github_dark" width="100%"/>
-</p>
-
-<p align="center" margin=0 padding=0>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=BeshoyEhab&theme=dark&hide_border=true&layout=compact" height="160"/>
-  <img src="https://github-stats-extended.vercel.app/api?username=BeshoyEhab&theme=dark&hide_border=true&show_icons=true&include_all_commits=true" height="160"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app?user=BeshoyEhab&theme=dark&hide_border=true"/>
-</p>
-
----
-
-## 📌 Featured Projects
-
-| Project | Description |
-|---|---|
-| [AIRoadmapPlanner](https://github.com/BeshoyEhab/AIRoadmapPlanner) | 🤖 AI-powered tool that generates personalized learning roadmaps |
-| [dot-man](https://github.com/BeshoyEhab/dot-man) | 🔧 Dotfiles manager with TUI — version-control your Linux config |
-| [pro-mgr](https://github.com/BeshoyEhab/pro-mgr) | 📁 CLI project navigator for quick workspace switching |
-| [wifi-tracker](https://github.com/BeshoyEhab/wifi-tracker) | 📡 WiFi network tracking tool |
-| [Chess-Game](https://github.com/BeshoyEhab/Chess-Game) | ♟️ Full chess game built in Java with a team |
-
----
-
-## 📬 Contact
-
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/bishoy_ehab)
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61568153291574)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bishoyehab)
-[![LeetCode](https://img.shields.io/badge/LeetCode-000000.svg?style=for-the-badge&logo=LeetCode&logoColor=%23d16c06)](https://leetcode.com/u/BishoyEhab/)
-
----
-
-## 📚 Currently Learning
-
-- 🧠 **AI/ML** — Deep learning, NLP, and computer vision with Python
-- 🎮 **Game Development** — Building games with Godot engine
-- 🐧 **Linux Systems** — Shell scripting, system administration, and kernel concepts
-- 🌐 **Open Source** — Contributing to and maintaining open source projects
+<!-- hero:end -->

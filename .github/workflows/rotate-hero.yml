@@ -57,15 +57,19 @@ jobs:
           # Remove leading spaces from heredoc
           sed -i 's/^          //' hero_block
 
-          # Replace everything before <h1 align="center"> with the new hero block
+          # Fail loudly rather than drop content if the markers go missing
+          grep -qx '<!-- hero:start -->' README.md
+          grep -qx '<!-- hero:end -->' README.md
+
+          # Replace only what sits between the hero markers
           awk '
-            /<h1 align="center">/ {
+            $0 == "<!-- hero:end -->" { skip=0 }
+            !skip { print }
+            $0 == "<!-- hero:start -->" {
               while ((getline line < "hero_block") > 0) print line
               close("hero_block")
-              found=1
+              skip=1
             }
-            !found { next }
-            { print }
           ' README.md > README.md.tmp && mv README.md.tmp README.md
 
       - name: Configure git
