@@ -49,7 +49,7 @@ pipx install animated-fetch
 
 - **Back-End AI Engineer Intern, FlyRank** (2026): AI-powered back-end services for NLP and agentic workflows.
 - **AI & Freelance Track, NTI Summer Training** (2026): Arabic/English Q&A assistants for small businesses.
-- **Vice Head, Resonance Committee, Microsoft Student Partners at Ain Shams** (2025 to present): technical workshops and campus events.
+- **Vice Head, Resonance Committee, Microsoft Student Partners at Ain Shams** (2025 to June 2026): technical workshops and campus events.
 
 ## 🛠️ Tech stack
 
