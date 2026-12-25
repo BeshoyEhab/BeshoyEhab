@@ -11,7 +11,7 @@
   <a href="https://leetcode.com/u/BishoyEhab/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-12171a?style=for-the-badge&logo=leetcode&logoColor=FFA116"/></a>
 </p>
 
-## Featured projects
+## 📌 Featured projects
 
 ### [dot-man](https://github.com/BeshoyEhab/dot-man)
 
@@ -45,24 +45,53 @@ pipx install animated-fetch
 | [pro-mgr](https://github.com/BeshoyEhab/pro-mgr) | Runs tasks for any project from any directory, with an interactive dashboard and automatic virtualenv activation. |
 | [wifi-tracker](https://github.com/BeshoyEhab/wifi-tracker) | Tracks WiFi usage live and per app, with data caps and warnings about unknown gateways. |
 
-## Experience
+## 💼 Experience
 
 - **Back-End AI Engineer Intern, FlyRank** (2026): AI-powered back-end services for NLP and agentic workflows.
 - **AI & Freelance Track, NTI Summer Training** (2026): Arabic/English Q&A assistants for small businesses.
 - **Vice Head, Resonance Committee, Microsoft Student Partners at Ain Shams** (2025 to present): technical workshops and campus events.
 
-## Tech stack
+## 🛠️ Tech stack
 
-- **AI:** RAG, LangGraph, MCP servers, FastAPI
-- **Languages:** Python, C++, Java, SQL, Bash, GDScript
-- **Tools:** Git, Linux, Neovim, Godot
+| Area | What I use |
+|---|---|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-B07219?style=for-the-badge) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white) |
+| **AI & Data** | ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-222222?style=for-the-badge&logo=modelcontextprotocol&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) |
+| **Backend, Web & UI** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white) |
+| **Tools & Systems** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white) ![Hyprland](https://img.shields.io/badge/Hyprland-222222?style=for-the-badge&logo=hyprland&logoColor=58E1FF) ![Neovim](https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white) |
+| **Game Dev** | ![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white) ![Pygame](https://img.shields.io/badge/Pygame-3776AB?style=for-the-badge&logo=python&logoColor=white) |
 
-## Now
+## 🌱 Now
 
 - Recording the first episodes of [Bishoy Dev](https://www.youtube.com/@bishoy-dev), a series going from Python to agentic AI.
 - Building RAG chatbots for small businesses as a [freelancer on Mostaql](https://mostaql.com/u/beshoyehab).
 
----
+## 📊 GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BeshoyEhab&amp;theme=github_dark">
+    <img alt="Contributions over the last year" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BeshoyEhab&amp;theme=github" width="100%"/>
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=BeshoyEhab&amp;hide_border=true&amp;show_icons=true&amp;include_all_commits=true&amp;theme=dark">
+    <img alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=BeshoyEhab&amp;hide_border=true&amp;show_icons=true&amp;include_all_commits=true&amp;theme=default" height="165"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=BeshoyEhab&amp;hide_border=true&amp;layout=compact&amp;langs_count=8&amp;theme=dark">
+    <img alt="Most used languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BeshoyEhab&amp;hide_border=true&amp;layout=compact&amp;langs_count=8&amp;theme=default" height="165"/>
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats-eight.vercel.app?user=BeshoyEhab&amp;hide_border=true&amp;theme=dark">
+    <img alt="Contribution streak" src="https://github-readme-streak-stats-eight.vercel.app?user=BeshoyEhab&amp;hide_border=true&amp;theme=default" />
+  </picture>
+</p>
 
 <!-- hero:start -->
 <!-- 🕹️ My contribution graph ate your dots -->
