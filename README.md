@@ -1,17 +1,28 @@
-<h1 align="center">Hey, I'm Bishoy Ehab 👋</h1>
+# Hey, I'm Bishoy Ehab 👋
 
-<p align="center">
-  CS student at Ain Shams, Cairo. I build <b>agentic AI systems</b> and <b>developer tools</b>.
-</p>
+<a href="https://github.com/BeshoyEhab/animated-fetch"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BeshoyEhab/BeshoyEhab/main/assets/mug-loop.gif"><img align="right" width="165" alt="A steaming Python mug, drawn in the terminal by animated-fetch" src="https://raw.githubusercontent.com/BeshoyEhab/BeshoyEhab/main/assets/mug-loop-dark.gif"/></picture></a>
 
-<p align="center">
+I make chatbots that **admit when they don't know**, and tools for people who **break their own computers**.
+
+Fourth-year computer science student at Ain Shams University, Cairo.
+
+**Looking for an AI or back-end internship or junior role.**
+
+<p>
   <a href="https://beshoyehab.github.io"><img alt="Website" src="https://img.shields.io/badge/Website-12171a?style=for-the-badge"/></a>
   <a href="https://beshoyehab.github.io/Bishoy%20Ehab%20-%20CV.pdf"><img alt="Download my CV" src="https://img.shields.io/badge/CV-12171a?style=for-the-badge"/></a>
   <a href="https://linkedin.com/in/bishoyehab"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge"/></a>
   <a href="https://leetcode.com/u/BishoyEhab/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-12171a?style=for-the-badge&logo=leetcode&logoColor=FFA116"/></a>
+  <a href="mailto:beshoyehabhhmm@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-12171a?style=for-the-badge"/></a>
 </p>
 
+<br clear="right"/>
+
 ## 📌 Featured projects
+
+### Shop chatbots: [website widget](https://github.com/BeshoyEhab/technest-rag-widget) and [Telegram bot](https://github.com/BeshoyEhab/nilebooks-telegram-bot)
+
+Support bots for a demo electronics store and a demo bookshop. They search the product catalog and store policies with BM25, an LLM writes the reply, and they say so when they don't know. The widget runs on FastAPI.
 
 ### [dot-man](https://github.com/BeshoyEhab/dot-man)
 
@@ -29,8 +40,6 @@ pipx install dotman-git
 
 Animated terminal art next to your `fastfetch` or `neofetch` output: vector scenes, GIFs, video, or the live output of any command.
 
-<a href="https://github.com/BeshoyEhab/animated-fetch"><img alt="A steaming Python mug animated in the terminal" src="https://raw.githubusercontent.com/BeshoyEhab/BeshoyEhab/main/assets/mug-loop.gif" width="160"/></a>
-
 ```bash
 pipx install animated-fetch
 ```
@@ -39,11 +48,13 @@ pipx install animated-fetch
 
 | Project | What it does |
 |---|---|
-| [technest-rag-widget](https://github.com/BeshoyEhab/technest-rag-widget) | A website chat widget that answers from a demo store's product catalog, and says so when it doesn't know. FastAPI, BM25 retrieval and an LLM. |
-| [nilebooks-telegram-bot](https://github.com/BeshoyEhab/nilebooks-telegram-bot) | A Telegram support bot for a demo bookstore, using the same approach over its books and store policies. |
 | [Quantum-Emulator](https://github.com/BeshoyEhab/Quantum-Emulator) | A small quantum assembly language and the emulator that runs it, built with NumPy and no quantum library. |
 | [pro-mgr](https://github.com/BeshoyEhab/pro-mgr) | Runs tasks for any project from any directory, with an interactive dashboard and automatic virtualenv activation. |
 | [wifi-tracker](https://github.com/BeshoyEhab/wifi-tracker) | Tracks WiFi usage live and per app, with data caps and warnings about unknown gateways. |
+
+## 🤝 Open source
+
+Six merged pull requests in [end-4/dots-hyprland](https://github.com/end-4/dots-hyprland), a Hyprland desktop setup with over 16,000 stars. I contributed an [`update.sh` script](https://github.com/end-4/dots-hyprland/pull/1336) and kept improving the updater: [building packages in `/tmp` with cleanup](https://github.com/end-4/dots-hyprland/pull/2768), [a default-choice option](https://github.com/end-4/dots-hyprland/pull/2915) and [a fix for truncated filenames](https://github.com/end-4/dots-hyprland/pull/2919).
 
 ## 💼 Experience
 
@@ -77,8 +88,8 @@ pipx install animated-fetch
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=BeshoyEhab&amp;hide_border=true&amp;show_icons=true&amp;include_all_commits=true&amp;theme=dark">
-    <img alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=BeshoyEhab&amp;hide_border=true&amp;show_icons=true&amp;include_all_commits=true&amp;theme=default" height="165"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=BeshoyEhab&amp;hide_border=true&amp;show_icons=true&amp;hide_rank=true&amp;include_all_commits=true&amp;theme=dark">
+    <img alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=BeshoyEhab&amp;hide_border=true&amp;show_icons=true&amp;hide_rank=true&amp;include_all_commits=true&amp;theme=default" height="165"/>
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=BeshoyEhab&amp;hide_border=true&amp;layout=compact&amp;langs_count=8&amp;theme=dark">
