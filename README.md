@@ -29,7 +29,7 @@ pipx install dotman-git
 
 Animated terminal art next to your `fastfetch` or `neofetch` output: vector scenes, GIFs, video, or the live output of any command.
 
-<a href="https://github.com/BeshoyEhab/animated-fetch"><img alt="A steaming Python mug animated in the terminal" src="https://raw.githubusercontent.com/BeshoyEhab/animated-fetch/main/previews/mug-angled.gif" width="160"/></a>
+<a href="https://github.com/BeshoyEhab/animated-fetch"><img alt="A steaming Python mug animated in the terminal" src="https://raw.githubusercontent.com/BeshoyEhab/BeshoyEhab/main/assets/mug-loop.gif" width="160"/></a>
 
 ```bash
 pipx install animated-fetch
