@@ -108,9 +108,9 @@ Six merged pull requests in [end-4/dots-hyprland](https://github.com/end-4/dots-
 <!-- 🕹️ My contribution graph ate your dots -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BeshoyEhab/BeshoyEhab/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BeshoyEhab/BeshoyEhab/output/github-snake.svg">
-    <img alt="Snake Contribution Graph" src="https://raw.githubusercontent.com/BeshoyEhab/BeshoyEhab/output/github-snake.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BeshoyEhab/BeshoyEhab/output/breakout/breakout-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BeshoyEhab/BeshoyEhab/output/breakout/breakout-light.svg">
+    <img alt="Breakout Contribution Graph" src="https://raw.githubusercontent.com/BeshoyEhab/BeshoyEhab/output/breakout/breakout-light.svg"/>
   </picture>
 </p>
 <!-- hero:end -->
