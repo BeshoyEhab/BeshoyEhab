@@ -1,6 +1,6 @@
 # Hey, I'm Bishoy Ehab 👋
 
-<a href="https://github.com/BeshoyEhab/animated-fetch"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BeshoyEhab/BeshoyEhab/main/assets/mug-loop.gif"><img align="right" width="165" alt="A steaming Python mug, drawn in the terminal by animated-fetch" src="https://raw.githubusercontent.com/BeshoyEhab/BeshoyEhab/main/assets/mug-loop-dark.gif"/></picture></a>
+<a href="https://github.com/BeshoyEhab/animated-fetch"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BeshoyEhab/BeshoyEhab/main/assets/mug-loop.webp"><img align="right" width="165" alt="A steaming Python mug, drawn in the terminal by animated-fetch" src="https://raw.githubusercontent.com/BeshoyEhab/BeshoyEhab/main/assets/mug-loop-light.webp"/></picture></a>
 
 I make chatbots that **admit when they don't know**, and tools for people who **break their own computers**.
 
