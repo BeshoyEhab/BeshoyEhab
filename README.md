@@ -34,6 +34,10 @@ A dotfile manager that treats each machine setup as a git branch, so you can try
 pipx install dotman-git
 ```
 
+### [Sadaf](https://github.com/BeshoyEhab/sadaf)
+
+My own Linux desktop for Hyprland. It joins two open source ones, [Caelestia Shell](https://github.com/caelestia-dots/shell) and [illogical-impulse](https://github.com/end-4/dots-hyprland), and I kept building on it: one-click looks, widgets you can move, and an updater that spots the files you changed. The name is Arabic for mother-of-pearl.
+
 ### [animated-fetch](https://github.com/BeshoyEhab/animated-fetch)
 
 [![PyPI](https://img.shields.io/pypi/v/animated-fetch?logo=pypi&logoColor=white&label=PyPI)](https://pypi.org/project/animated-fetch/)
